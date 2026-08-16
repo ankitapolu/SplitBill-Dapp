@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { WalletProvider, useWallet } from './context/WalletContext';
 import WalletConnect from './components/WalletConnect';
 import BalanceDisplay from './components/BalanceDisplay';
@@ -270,6 +271,7 @@ export default function App() {
       <WalletProvider>
         <AppContent />
       </WalletProvider>
+      <Analytics />
     </ErrorBoundary>
   );
 }
